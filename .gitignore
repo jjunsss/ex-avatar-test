@@ -1,0 +1,32 @@
+# Installation artifacts - large files
+fitting/tools/DECA/
+fitting/tools/Hand4Whole_RELEASE/
+fitting/tools/mmpose/
+fitting/tools/segment-anything/
+fitting/tools/Depth-Anything-V2/
+fitting/tools/diff-gaussian-rasterization-depth/
+fitting/tools/COLMAP/
+
+# Model files - too large for git
+fitting/common/utils/human_model_files/
+avatar/common/utils/human_model_files/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+
+# Conda
+.conda/

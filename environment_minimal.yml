@@ -1,0 +1,43 @@
+name: exavatar
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch=2.1.0
+  - torchvision=0.16.0
+  - torchaudio=2.1.0
+  - pytorch-cuda=12.1
+  - cudatoolkit=11.8
+  - numpy=1.26.4
+  - scipy
+  - pillow
+  - pyyaml
+  - tqdm
+  - pip
+  - pip:
+    - smplx==0.1.28
+    - chumpy
+    - opencv-python==4.10.0.84
+    - scikit-image
+    - trimesh
+    - pyrender
+    - lpips
+    - kornia
+    - einops
+    - transformers
+    - diffusers
+    - accelerate
+    - mmcv==2.1.0
+    - mmdet==3.3.0
+    - mmengine==0.10.7
+    - plyfile
+    - imageio
+    - imageio-ffmpeg
+    - matplotlib
+    - tensorboard
+    - wandb
+    - fvcore
+    - iopath
